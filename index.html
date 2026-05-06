@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Asad Ali — Software Engineer & IT Support | Hobart, Australia</title>
+<meta name="description" content="Asad Ali is a Hobart-based Software Engineer and IT Support specialist crafting meaningful digital experiences — from infrastructure to interface."/>
+<meta name="keywords" content="Asad Ali, Software Engineer, IT Support, Front End Developer, Hobart, Australia, React, JavaScript, Web Development"/>
+<meta name="author" content="Asad Ali"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://asadali.com.au"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://asadali.com.au"/>
+<meta property="og:title" content="Asad Ali — Software Engineer & IT Support"/>
+<meta property="og:description" content="Hobart-based Software Engineer and IT Support specialist crafting meaningful digital experiences."/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Asad Ali — Software Engineer & IT Support"/>
+<meta name="twitter:description" content="Hobart-based Software Engineer and IT Support specialist crafting meaningful digital experiences."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--black:#0e0e0e;--white:#f9f8f5;--muted:#888;--border:rgba(0,0,0,0.08);--serif:'DM Serif Display',Georgia,serif;--sans:'DM Sans',sans-serif;--mono:'DM Mono',monospace}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--white);color:var(--black);font-size:15px;line-height:1.7;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.25rem 3rem;background:rgba(249,248,245,0.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:0.5px solid var(--border)}
+.nav-logo{font-family:var(--mono);font-size:13px;font-weight:300;letter-spacing:0.08em;color:var(--black);text-decoration:none}
+.nav-links{display:flex;gap:1.75rem;list-style:none}
+.nav-links a{font-size:12px;color:var(--muted);text-decoration:none;letter-spacing:0.05em;transition:color 0.2s;text-transform:uppercase}
+.nav-links a:hover{color:var(--black)}
+.nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.nav-hamburger span{display:block;width:22px;height:1px;background:var(--black);transition:all 0.3s}
+.nav-hamburger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--white);z-index:99;flex-direction:column;justify-content:center;align-items:center;gap:2.5rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:var(--serif);font-size:2.5rem;color:var(--black);text-decoration:none;font-style:italic}
+.mobile-menu a:hover{color:var(--muted)}
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:8rem 3rem 5rem;position:relative;overflow:hidden}
+.hero-grid{position:absolute;top:0;right:0;width:50%;height:100%;display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(14,1fr);opacity:0.035;pointer-events:none}
+.hero-grid span{border:0.5px solid var(--black)}
+.hero-tag{font-family:var(--mono);font-size:11px;font-weight:300;letter-spacing:0.18em;color:var(--muted);margin-bottom:1.5rem;text-transform:uppercase;animation:fadeUp 0.6s ease both}
+.hero-name{font-family:var(--serif);font-size:clamp(3.5rem,9vw,8rem);line-height:0.95;letter-spacing:-0.02em;margin-bottom:1.25rem;color:var(--black);animation:fadeUp 0.7s 0.1s ease both}
+.hero-name em{font-style:italic;color:var(--muted)}
+.hero-tagline{font-size:16px;font-weight:300;color:var(--muted);max-width:440px;margin-bottom:3rem;line-height:1.7;animation:fadeUp 0.7s 0.2s ease both}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;animation:fadeUp 0.7s 0.3s ease both}
+.btn-primary{font-family:var(--mono);font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--white);background:var(--black);padding:0.75rem 1.75rem;text-decoration:none;transition:opacity 0.2s;display:inline-block}
+.btn-primary:hover{opacity:0.7}
+.btn-ghost{font-family:var(--mono);font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--black);border:0.5px solid rgba(0,0,0,0.3);padding:0.75rem 1.75rem;text-decoration:none;transition:opacity 0.2s;display:inline-block}
+.btn-ghost:hover{opacity:0.5}
+.hero-scroll{position:absolute;right:3rem;bottom:3rem;font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:0.12em;writing-mode:vertical-rl;text-transform:uppercase}
+.hero-location{position:absolute;left:3rem;bottom:3rem;font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:0.1em}
+section{padding:6rem 3rem;border-top:0.5px solid var(--border)}
+.section-label{font-family:var(--mono);font-size:10px;font-weight:300;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-bottom:3rem}
+.section-heading{font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin-bottom:3rem}
+.section-heading em{font-style:italic;color:var(--muted)}
+#about{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start}
+.about-left .section-heading{margin-bottom:1rem}
+.about-body p{font-size:15px;font-weight:300;color:#444;line-height:1.85;margin-bottom:1.25rem}
+.skills-row{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:2rem}
+.skill-pill{font-family:var(--mono);font-size:10px;font-weight:300;letter-spacing:0.08em;border:0.5px solid rgba(0,0,0,0.18);padding:0.3rem 0.7rem;border-radius:100px;color:var(--black)}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.edu-card{border:0.5px solid var(--border);padding:2rem;transition:border-color 0.2s}
+.edu-card:hover{border-color:rgba(0,0,0,0.2)}
+.edu-year{font-family:var(--mono);font-size:10px;font-weight:300;letter-spacing:0.1em;color:var(--muted);margin-bottom:1rem}
+.edu-degree{font-family:var(--serif);font-size:1.3rem;line-height:1.2;margin-bottom:0.4rem;color:var(--black)}
+.edu-school{font-size:13px;font-weight:500;color:var(--black);margin-bottom:0.5rem}
+.edu-desc{font-size:13px;font-weight:300;color:var(--muted);line-height:1.7}
+.exp-list{display:flex;flex-direction:column}
+.exp-item{display:grid;grid-template-columns:180px 1fr;gap:3rem;padding:2rem 0;border-bottom:0.5px solid var(--border)}
+.exp-item:first-child{border-top:0.5px solid var(--border)}
+.exp-period{font-family:var(--mono);font-size:10px;font-weight:300;letter-spacing:0.1em;color:var(--muted);margin-bottom:0.5rem;text-transform:uppercase}
+.exp-company{font-size:13px;font-weight:500;color:var(--black)}
+.exp-location{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:0.25rem}
+.exp-role{font-family:var(--serif);font-size:1.4rem;line-height:1.2;margin-bottom:0.75rem;color:var(--black)}
+.exp-desc{font-size:14px;font-weight:300;color:#555;line-height:1.8;margin-bottom:1rem}
+.exp-tags{display:flex;flex-wrap:wrap;gap:0.4rem}
+.exp-tag{font-family:var(--mono);font-size:10px;background:#eeede8;color:#666;padding:0.2rem 0.55rem;border-radius:3px}
+.exp-badge{display:inline-block;font-family:var(--mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;background:var(--black);color:var(--white);padding:0.2rem 0.5rem;border-radius:2px;margin-left:0.5rem;vertical-align:middle}
+.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.project-card{border:0.5px solid var(--border);overflow:hidden;transition:border-color 0.2s;position:relative}
+.project-card:hover{border-color:rgba(0,0,0,0.22)}
+.project-num{font-family:var(--mono);font-size:10px;font-weight:300;color:var(--muted);margin-bottom:1.5rem;letter-spacing:0.1em}
+.project-cat{font-family:var(--mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:0.75rem}
+.project-title{font-family:var(--serif);font-size:1.3rem;line-height:1.2;margin-bottom:0.75rem;color:var(--black)}
+.project-desc{font-size:13px;font-weight:300;color:var(--muted);line-height:1.75}
+.project-stack{display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:1.5rem}
+.stack-tag{font-family:var(--mono);font-size:10px;background:#eeede8;color:#666;padding:0.2rem 0.55rem;border-radius:3px}
+#contact{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.contact-heading{font-family:var(--serif);font-size:clamp(2.5rem,5vw,4rem);line-height:1.0;margin-bottom:1rem}
+.contact-heading em{font-style:italic;color:var(--muted)}
+.contact-sub{font-size:14px;font-weight:300;color:var(--muted);line-height:1.7;max-width:320px}
+.contact-link{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;border-bottom:0.5px solid var(--border);text-decoration:none;color:var(--black);transition:opacity 0.2s}
+.contact-link:first-child{border-top:0.5px solid var(--border)}
+.contact-link:hover{opacity:0.45}
+.contact-link-label{font-family:var(--mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);min-width:80px}
+.contact-link-value{font-size:14px;font-weight:300;flex:1;padding:0 1rem}
+.contact-arrow{font-size:16px;color:var(--muted)}
+footer{border-top:0.5px solid var(--border);padding:2rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-copy{font-family:var(--mono);font-size:10px;font-weight:300;color:var(--muted);letter-spacing:0.08em}
+
+.project-img{width:100%;height:160px;object-fit:cover;display:block;background:#e8e7e2}
+.project-img-placeholder{width:100%;height:160px;display:flex;align-items:center;justify-content:center;background:#f0efe9;border-bottom:0.5px solid var(--border)}
+.project-img-placeholder span{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase}
+.project-card-body{padding:1.5rem 1.75rem 1.75rem}
+.project-card-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.75rem}
+.project-ext-link{font-size:14px;color:var(--muted);text-decoration:none;transition:color 0.2s;flex-shrink:0;margin-left:0.5rem;margin-top:2px}
+.project-ext-link:hover{color:var(--black)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){
+  nav{padding:1rem 1.5rem}
+  .nav-links{display:none}
+  .nav-hamburger{display:flex}
+  #hero{padding:7rem 1.5rem 4rem}
+  .hero-scroll{display:none}
+  .hero-location{left:1.5rem;bottom:1.5rem}
+  section{padding:4rem 1.5rem}
+  #about{grid-template-columns:1fr;gap:2rem}
+  .edu-grid{grid-template-columns:1fr}
+  .exp-item{grid-template-columns:1fr;gap:0.5rem}
+  .exp-meta{display:flex;flex-wrap:wrap;gap:0.75rem;align-items:baseline}
+  .exp-period{margin-bottom:0}
+  .projects-grid{grid-template-columns:1fr}
+  #contact{grid-template-columns:1fr;gap:2.5rem}
+  footer{padding:1.5rem}
+}
+@media(max-width:480px){
+  nav{padding:1rem}
+  section{padding:3rem 1rem}
+  #hero{padding:6rem 1rem 3.5rem}
+  footer{padding:1.5rem 1rem}
+}
+a:focus-visible,button:focus-visible{outline:2px solid var(--black);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<nav role="navigation" aria-label="Main navigation">
+  <a class="nav-logo" href="#" aria-label="Asad Ali Home">Asad Ali</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu(this)">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" role="dialog" aria-label="Mobile navigation" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#education" onclick="closeMenu()">Education</a>
+  <a href="#experience" onclick="closeMenu()">Experience</a>
+  <a href="#projects" onclick="closeMenu()">Projects</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<section id="hero" aria-label="Introduction">
+  <div class="hero-grid" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <p class="hero-tag">Software Engineer &amp; IT Support — Hobart, AU</p>
+  <h1 class="hero-name">Asad <em>Ali</em></h1>
+  <p class="hero-tagline">Crafting meaningful digital experiences — from infrastructure to interface, back to front.</p>
+  <div class="hero-btns">
+    <a class="btn-primary" href="#projects">View my work</a>
+    <a class="btn-ghost" href="#contact">Get in touch</a>
+  </div>
+  <span class="hero-location" aria-label="Location: Hobart, Australia">📍 Hobart, Australia</span>
+  <span class="hero-scroll" aria-hidden="true">scroll ↓</span>
+</section>
+
+<section id="about" aria-labelledby="about-heading">
+  <div class="about-left">
+    <h2 class="section-heading" id="about-heading">Turning ideas into <em>working</em> software</h2>
+  </div>
+  <div class="about-body">
+    <p>Hi, I'm Asad — a Hobart-based software engineer and IT support specialist with a passion for crafting meaningful digital experiences from the ground up.</p>
+    <p>With an international background spanning Pakistan and Canada before calling Australia home, I bring a global perspective to every project. I bridge the gap between technical infrastructure and polished user-facing products — caring about every layer from server to screen.</p>
+    <p>When I'm not building or fixing things, I'm exploring emerging technologies and finding ways to turn complex problems into simple, elegant solutions.</p>
+    <div class="skills-row" aria-label="Skills">
+      <span class="skill-pill">HTML / CSS</span>
+      <span class="skill-pill">JavaScript</span>
+      <span class="skill-pill">React</span>
+      <span class="skill-pill">Node.js</span>
+      <span class="skill-pill">Python</span>
+      <span class="skill-pill">AWS</span>
+      <span class="skill-pill">MySQL</span>
+      <span class="skill-pill">IT Support</span>
+      <span class="skill-pill">Networking</span>
+      <span class="skill-pill">Linux</span>
+      <span class="skill-pill">Git</span>
+    </div>
+  </div>
+</section>
+
+<section id="education" aria-labelledby="education-heading">
+  <h2 class="section-heading" id="education-heading">Academic <em>Background</em></h2>
+  <div class="edu-grid">
+    <div class="edu-card">
+      <p class="edu-year">Masters</p>
+      <h3 class="edu-degree">Master of Information Technology</h3>
+      <p class="edu-school">Torrens University — Hobart, Australia</p>
+      <p class="edu-desc">Advanced studies in software development, cloud computing, and enterprise IT systems. Developed expertise in full-stack development and modern engineering practices.</p>
+    </div>
+    <div class="edu-card">
+      <p class="edu-year">Bachelors</p>
+      <h3 class="edu-degree">Bachelor of Computer Science</h3>
+      <p class="edu-school">COMSATS University — Pakistan</p>
+      <p class="edu-desc">Studied core computer science fundamentals including software engineering, data structures, algorithms, and systems design. Built a strong foundation in programming and problem solving.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience" aria-labelledby="experience-heading">
+  <h2 class="section-heading" id="experience-heading">Work <em>History</em></h2>
+  <div class="exp-list">
+    <div class="exp-item">
+      <div class="exp-meta">        <p class="exp-company">Tassy Tech</p>
+        <p class="exp-location">Hobart, Australia</p>
+      </div>
+      <div class="exp-content">
+        <h3 class="exp-role">IT Support Engineer</h3>
+        <p class="exp-desc">Currently delivering technical support to clients across Hobart, troubleshooting hardware, software, and networking issues. Managing system configurations, user onboarding, and ongoing maintenance — ensuring minimal downtime and a consistently high standard of service.</p>
+        <div class="exp-tags">
+          <span class="exp-tag">IT Support</span><span class="exp-tag">Networking</span><span class="exp-tag">Windows</span><span class="exp-tag">macOS</span><span class="exp-tag">Troubleshooting</span>
+        </div>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-meta">        <p class="exp-company">Native Ads Inc.</p>
+        <p class="exp-location">Canada</p>
+      </div>
+      <div class="exp-content">
+        <h3 class="exp-role">Front End Engineer</h3>
+        <p class="exp-desc">Built and maintained responsive user interfaces for a digital advertising platform serving thousands of users. Worked closely with designers and back-end engineers to deliver fast, accessible, and visually polished web experiences.</p>
+        <div class="exp-tags">
+          <span class="exp-tag">React</span><span class="exp-tag">JavaScript</span><span class="exp-tag">HTML</span><span class="exp-tag">CSS</span><span class="exp-tag">Git</span>
+        </div>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-meta">        <p class="exp-company">Ground Control</p>
+        <p class="exp-location">Canada</p>
+      </div>
+      <div class="exp-content">
+        <h3 class="exp-role">Software Engineer</h3>
+        <p class="exp-desc">Designed and developed software solutions across the full stack, contributing to product features, internal tooling, and system improvements. Collaborated with cross-functional teams in an agile environment to ship reliable, scalable code.</p>
+        <div class="exp-tags">
+          <span class="exp-tag">JavaScript</span><span class="exp-tag">Node.js</span><span class="exp-tag">Python</span><span class="exp-tag">APIs</span><span class="exp-tag">Git</span>
+        </div>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-meta">        <p class="exp-company">Quinlan Consulting</p>
+        <p class="exp-location">Industry Placement</p>
+      </div>
+      <div class="exp-content">
+        <h3 class="exp-role">Software Developer — Industry Placement</h3>
+        <p class="exp-desc">Completed an industry placement contributing to real-world consulting projects. Gained hands-on experience working within a professional environment, applying academic knowledge to solve practical business and technology challenges.</p>
+        <div class="exp-tags">
+          <span class="exp-tag">Software Development</span><span class="exp-tag">Consulting</span><span class="exp-tag">Problem Solving</span><span class="exp-tag">Teamwork</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" aria-labelledby="projects-heading">
+  <h2 class="section-heading" id="projects-heading">Projects &amp; <em>Builds</em></h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-img-placeholder"><span>tassytech.com</span></div>
+      <div class="project-card-body">
+        <p class="project-cat">IT Support</p>
+        <div class="project-card-header">
+          <h3 class="project-title">Tassy Tech</h3>
+          <a class="project-ext-link" href="https://tassytech.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Tassy Tech">↗</a>
+        </div>
+        <p class="project-desc">Currently delivering technical support to clients across Hobart — troubleshooting hardware, software, and networking issues while managing system configurations and user onboarding.</p>
+        <div class="project-stack">
+          <span class="stack-tag">IT Support</span><span class="stack-tag">Networking</span><span class="stack-tag">Windows</span><span class="stack-tag">macOS</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-img-placeholder"><span>quinlanconsulting.com</span></div>
+      <div class="project-card-body">
+        <p class="project-cat">Industry Placement</p>
+        <div class="project-card-header">
+          <h3 class="project-title">Quinlan Consulting</h3>
+        </div>
+        <p class="project-desc">Completed an industry placement contributing to real-world consulting projects. Applied academic knowledge to solve practical business and technology challenges in a professional environment.</p>
+        <div class="project-stack">
+          <span class="stack-tag">Software Development</span><span class="stack-tag">Consulting</span><span class="stack-tag">Problem Solving</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-img-placeholder"><span>groundcontrol.com</span></div>
+      <div class="project-card-body">
+        <p class="project-cat">Software Engineering</p>
+        <div class="project-card-header">
+          <h3 class="project-title">Ground Control</h3>
+        </div>
+        <p class="project-desc">Designed and developed software solutions across the full stack — contributing to product features, internal tooling, and system improvements in an agile team environment.</p>
+        <div class="project-stack">
+          <span class="stack-tag">JavaScript</span><span class="stack-tag">Node.js</span><span class="stack-tag">Python</span><span class="stack-tag">APIs</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-img-placeholder"><span>nativeads.com</span></div>
+      <div class="project-card-body">
+        <p class="project-cat">Digital Advertising Platform</p>
+        <div class="project-card-header">
+          <h3 class="project-title">Native Ads Inc.</h3>
+          <a class="project-ext-link" href="https://nativeads.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Native Ads">↗</a>
+        </div>
+        <p class="project-desc">Built responsive front-end interfaces for a leading native advertising platform. Developed performant, accessible UI components handling high-traffic ad campaigns at scale.</p>
+        <div class="project-stack">
+          <span class="stack-tag">React</span><span class="stack-tag">JavaScript</span><span class="stack-tag">HTML/CSS</span><span class="stack-tag">Git</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-heading">
+  <div>
+    <h2 class="contact-heading" id="contact-heading">Let's work <em>together</em></h2>
+    <p class="contact-sub">Open to freelance projects, full-time roles, and interesting collaborations. Based in Hobart — available remotely worldwide.</p>
+  </div>
+  <div class="contact-links">
+    <a class="contact-link" href="mailto:asadali067@gmail.com" aria-label="Email Asad Ali">
+      <span class="contact-link-label">Email</span>
+      <span class="contact-link-value">asadali067@gmail.com</span>
+      <span class="contact-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="contact-link" href="https://linkedin.com/in/asadali" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+      <span class="contact-link-label">LinkedIn</span>
+      <span class="contact-link-value">linkedin.com/in/asadali</span>
+      <span class="contact-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="contact-link" href="https://github.com/iamasadali" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+      <span class="contact-link-label">GitHub</span>
+      <span class="contact-link-value">github.com/iamasadali</span>
+      <span class="contact-arrow" aria-hidden="true">↗</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-copy">© 2026 Asad Ali — Hobart, Australia</span>
+  <span class="footer-copy">asadali.com.au</span>
+</footer>
+
+<script>
+function toggleMenu(btn){
+  var menu=document.getElementById('mobileMenu');
+  var open=menu.classList.toggle('open');
+  btn.classList.toggle('open');
+  btn.setAttribute('aria-expanded',open);
+  document.body.style.overflow=open?'hidden':'';
+}
+function closeMenu(){
+  var menu=document.getElementById('mobileMenu');
+  var btn=document.querySelector('.nav-hamburger');
+  menu.classList.remove('open');
+  btn.classList.remove('open');
+  btn.setAttribute('aria-expanded','false');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu();});
+</script>
+</body>
+</html>
